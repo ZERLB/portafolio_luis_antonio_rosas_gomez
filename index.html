@@ -370,7 +370,7 @@ ul{margin:0;padding:0;list-style:none}
         </div>
         <div class="stats">
           <div class="stat"><b><span class="num" data-n="20">0</span>+</b><span data-i="hero.s2">sistemas construidos</span></div>
-          <div class="stat"><b><span class="num" data-n="2000">0</span>+</b><span data-i="hero.s3">usuarios diarios</span></div>
+          <div class="stat"><b><span class="num" data-n="2000">0</span>+</b><span data-i="hero.s3">usuarios</span></div>
           <div class="stat"><b><span class="num" data-n="4">0</span>+</b><span data-i="hero.s4">años en producción</span></div>
         </div>
       </div>
@@ -847,8 +847,8 @@ ul{margin:0;padding:0;list-style:none}
     ['dim','  api-principal   '],['ok','online'],['dim','   ↺ 0   mem 118 MB'],['nl'],['nl'],
     ['pr','admin@proxy'],['dim',':~$ '],['cm','curl -s -o /dev/null -w "%{http_code}" https://…/'],['nl'],
     ['ok','  200'],['nl'],['nl'],
-    ['pr','luis@mac'],['dim',':~$ '],['cm','node captura.js https://… --movil --salida prueba.png'],['nl'],
-    ['dim','  erroresPagina: 0 · respuestas5xx: 0 · capturas: 1 '],['vi','✔ revisadas una por una'],['nl'],['nl'],
+    ['pr','luis@dev'],['dim',':~$ '],['cm','npx playwright test'],['nl'],
+    ['dim','  escritorio y móvil '],['vi','✔ pruebas aprobadas'],['nl'],['nl'],
     ['wa','  → sistemas en línea, cambios probados. buen día.'],['nl']
   ];
   var LINES_EN=[
@@ -856,8 +856,8 @@ ul{margin:0;padding:0;list-style:none}
     ['dim','  main-api   '],['ok','online'],['dim','   ↺ 0   mem 118 MB'],['nl'],['nl'],
     ['pr','admin@proxy'],['dim',':~$ '],['cm','curl -s -o /dev/null -w "%{http_code}" https://…/'],['nl'],
     ['ok','  200'],['nl'],['nl'],
-    ['pr','luis@mac'],['dim',':~$ '],['cm','node capture.js https://… --mobile --out test.png'],['nl'],
-    ['dim','  pageErrors: 0 · 5xx: 0 · screenshots: 1 '],['vi','✔ reviewed one by one'],['nl'],['nl'],
+    ['pr','luis@dev'],['dim',':~$ '],['cm','npx playwright test'],['nl'],
+    ['dim','  desktop and mobile '],['vi','✔ tests passed'],['nl'],['nl'],
     ['wa','  → systems online, changes tested. good day.'],['nl']
   ];
   var LINES=(document.documentElement.lang==='en')?LINES_EN:LINES_ES;
@@ -933,7 +933,7 @@ ul{margin:0;padding:0;list-style:none}
     'hero.pill':'Available for projects and consulting',
     'hero.role':'Computer Systems Engineer <span>·</span> Full Stack <span>·</span> Infrastructure',
     'hero.lead':'I build complete web systems in TypeScript and JavaScript, and I take care of the infrastructure they run on. All in real production, with more than two thousand users.',
-    'hero.cta1':'See projects','hero.cta2':'Get in touch','hero.s2':'systems built','hero.s3':'daily users','hero.s4':'years in production',
+    'hero.cta1':'See projects','hero.cta2':'Get in touch','hero.s2':'systems built','hero.s3':'users','hero.s4':'years in production',
     'about.k':'About me','about.h':'From code to bare metal, and back',
     'about.p1':'I work at the <strong>Technology Directorate of Universidad de la Salud</strong> (Mexico City), where I develop the university systems —SIGU, NEXUS, clinical placements, assessment items, courses— and manage the infrastructure behind them.',
     'about.p2':'I like to <strong>close the whole loop</strong>: design the API, build the interface, put it online and check every change with real tests before saying “done”.',
