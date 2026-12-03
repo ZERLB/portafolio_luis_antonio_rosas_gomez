@@ -17,7 +17,7 @@
 Una sola página que cuenta lo que hago y los sistemas en los que trabajo:
 
 - **Sobre mí y datos rápidos.** Rol, enfoque, idiomas y lo que estoy usando ahora.
-- **Stack por capas.** Lenguajes, backend, frontend, bases de datos, servidores, redes, plataformas, creación de videojuegos (Godot 4) y video programático.
+- **Stack por capas.** Lenguajes, backend, frontend, bases de datos, servidores, redes, plataformas, creación de videojuegos (Godot 4) y herramientas de video.
 - **Proyectos.** SIGU, NEXUS v2, campos clínicos, reactivos, asistente virtual con voz, 100 UNISOS dijeron, clínica universitaria, cursos de inglés, suite DTE, un juego en Godot 4 y este sitio. Cada sistema se describe por lo que hace; el código institucional es privado.
 - **Experiencia y certificaciones.**
 - **Contacto.** Correo y un formulario que abre tu cliente de correo con el mensaje listo; no guarda nada en ningún servidor.
