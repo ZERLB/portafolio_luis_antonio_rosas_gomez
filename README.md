@@ -1,56 +1,43 @@
-# Portafolio · Luis Antonio Rosas Gómez
+# Portafolio de Luis Antonio Rosas Gómez
 
-> Ingeniero en Sistemas Computacionales · Full Stack · Infraestructura · Ciudad de México
+Ingeniero en Sistemas Computacionales. Full stack e infraestructura. Ciudad de México.
 
-<div align="center">
+**[Abrir el portafolio](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/)** · [In English](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/?lang=en) · [Mi perfil de GitHub](https://github.com/ZERLB) · [luisrosasgom@gmail.com](mailto:luisrosasgom@gmail.com)
 
-[![Sitio en vivo](https://img.shields.io/website?down_color=red&down_message=fuera%20de%20l%C3%ADnea&label=Sitio%20en%20vivo&up_color=22d3ee&up_message=en%20l%C3%ADnea&url=https%3A%2F%2Fzerlb.github.io%2Fportafolio_luis_antonio_rosas_gomez%2F)](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/)
-[![Perfil de GitHub](https://img.shields.io/badge/GitHub-ZERLB-181717?logo=github&logoColor=white)](https://github.com/ZERLB)
-[![Correo](https://img.shields.io/badge/Correo-luisrosasgom%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:luisrosasgom@gmail.com)
+![Portada del portafolio](img/compartir.jpg)
 
-**[🌐 Abrir el portafolio](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/)** · [English version](https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/?lang=en)
+## Qué cuenta
 
-</div>
-
-## Qué hay dentro
-
-Una sola página que cuenta lo que hago y los sistemas en los que trabajo:
-
-- **Sobre mí y datos rápidos.** Rol, enfoque, idiomas y lo que estoy usando ahora.
-- **Stack por capas.** Lenguajes, backend, frontend, bases de datos, servidores, redes, plataformas, creación de videojuegos (Godot 4) y herramientas de video.
-- **Proyectos.** SIGU, NEXUS v2, campos clínicos, reactivos, asistente virtual con voz, 100 UNISOS dijeron, clínica universitaria, cursos de inglés, suite DTE, un juego en Godot 4 y este sitio. Cada sistema se describe por lo que hace; el código institucional es privado.
-- **Experiencia y certificaciones.**
-- **Contacto.** Correo y un formulario que abre tu cliente de correo con el mensaje listo; no guarda nada en ningún servidor.
+- **Sobre mí.** En qué trabajo, qué hago y con qué estoy ahora.
+- **Proyectos.** Los sistemas que he hecho para la universidad (SIGU, NEXUS v2, campos clínicos, reactivos, asistente virtual con voz, 100 UNISOS dijeron y otros), mi código abierto ([Liquid Glass Web](https://github.com/ZERLB/liquid-glass-web) y mis correcciones a [agent-desktop](https://github.com/vercel-labs/agent-desktop)) y un juego en Godot 4. El código institucional es privado, así que cada sistema se describe por lo que hace.
+- **Stack**, por capa: lenguajes, backend, frontend, bases de datos, servidores, redes, plataformas y videojuegos.
+- **Experiencia, certificaciones y contacto.** El formulario abre tu correo con el mensaje ya escrito; no guarda nada en ningún servidor.
 
 ## Cómo está hecho
 
+Un `index.html` con su CSS y su JavaScript adentro, sin frameworks, sin compilar y sin rastreadores. No pide nada a otros sitios: las letras y las imágenes viven aquí.
+
 | | |
 |---|---|
-| **Un solo archivo** | `index.html` con CSS y JavaScript incrustados. Sin frameworks, sin dependencias de compilación, sin rastreadores. |
-| **Temas** | Claro y oscuro. Sigue la preferencia del sistema y recuerda la elección. |
-| **Idiomas** | Español por defecto e inglés con un botón (o `?lang=en`). Los textos viven en un diccionario dentro de la página. |
-| **Íconos** | Incrustados como símbolos SVG (de [Simple Icons](https://simpleicons.org/), CC0), para que la página cargue completa aunque no haya internet hacia terceros. |
-| **Accesibilidad** | Enlace para saltar al contenido, foco visible, etiquetas ARIA en controles y contraste revisado en los dos temas. |
+| **Idiomas** | El español está escrito en la página; el inglés, en el diccionario `EN` del final. Cada texto se une por su clave `data-i`. `?lang=en` y `?lang=es` mandan sobre lo que la persona eligió antes. |
+| **Tema** | Sigue el claro u oscuro del sistema. El botón pone el contrario y al volver a tocarlo regresa al del sistema. |
+| **Accesibilidad** | Se usa completo con teclado y lector de pantalla, aguanta la letra al 200 % y se lee aunque no haya JavaScript. |
+| **Impresión** | Al imprimir quita menús y formulario, y muestra la dirección de cada enlace. |
 
-## Verlo en local
+```
+index.html   la página
+fuentes/     Source Serif 4 y Source Sans 3, con su licencia (SIL Open Font License)
+img/         foto, icono, tarjeta para redes y figura de Liquid Glass Web
+```
 
-No necesita instalar nada:
+Para agregar un proyecto: copia un `<li class="fila eje">` de la sección `#proyectos`, cambia sus claves `data-i` y agrega las mismas claves en inglés a `EN`.
+
+## Verlo en tu computadora
 
 ```sh
 git clone https://github.com/ZERLB/portafolio_luis_antonio_rosas_gomez.git
 cd portafolio_luis_antonio_rosas_gomez
 python3 -m http.server 8080
-# abrir http://127.0.0.1:8080/
 ```
 
-También basta con abrir `index.html` en el navegador.
-
-## Dónde se publica
-
-- **GitHub Pages**, desde la rama `main`: <https://zerlb.github.io/portafolio_luis_antonio_rosas_gomez/>
-
----
-
-<div align="center">
-<sub>© 2026 Luis Antonio Rosas Gómez · <a href="https://github.com/ZERLB">ZERLB</a> · Hecho a mano con HTML, CSS y JavaScript.</sub>
-</div>
+Y abre `http://127.0.0.1:8080/`. Se publica con GitHub Pages desde la rama `main`.
