@@ -91,6 +91,7 @@ button,input,textarea{font:inherit;color:inherit}
 .ajustes button{background:none;border:0;padding:.625rem 0;cursor:pointer;font-size:1.0625rem;color:var(--gris);text-decoration:underline 1px;text-underline-offset:.3em}
 .ajustes button:hover{color:var(--tinta)}
 html:not(.js) .ajustes{visibility:hidden}
+html:not(.js) :is(.formulario,#copiar){display:none}
 .presenta .impreso{display:none}
 
 /* Portada */
@@ -450,7 +451,7 @@ html:not(.js) .ajustes{visibility:hidden}
           <div><dt>GitHub</dt><dd><a href="https://github.com/ZERLB">github.com/ZERLB</a></dd></div>
         </dl>
       </div>
-      <form class="formulario" id="form" action="mailto:luisrosasgom@gmail.com" method="post" enctype="text/plain" aria-labelledby="t-fo">
+      <form class="formulario" id="form" aria-labelledby="t-fo">
         <h3 id="t-fo" data-i="fo.t">Escríbeme desde aquí</h3>
         <p class="sub" data-i="fo.p">El formulario abre tu correo con el mensaje ya redactado; no guarda nada en ningún servidor.</p>
         <label class="campo"><span data-i="fo.n">Tu nombre</span><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></label>
